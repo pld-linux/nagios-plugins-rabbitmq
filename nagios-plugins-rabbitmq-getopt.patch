@@ -1,0 +1,232 @@
+Getopt::Long reports "Duplicate specification" on every run.
+
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_aliveness
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_aliveness
+@@ -62,17 +62,17 @@
+     default => "/"
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_cluster
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_cluster
+@@ -54,17 +54,17 @@
+     default => "guest"
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_connections
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_connections
+@@ -67,17 +67,17 @@
+     help => 'Specify the client username to limit the connections for (optional)',
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_exchange
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_exchange
+@@ -76,17 +76,17 @@
+    Specify -1 if no critical threshold.},
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_objects
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_objects
+@@ -45,17 +45,17 @@
+     default => "guest"
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_overview
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_overview
+@@ -62,17 +62,17 @@
+    Specify -1 if no critical threshold.},
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_partition
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_partition
+@@ -60,17 +60,17 @@
+     default => "guest"
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_queue
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_queue
+@@ -77,17 +77,17 @@
+    Specify -1 if no critical threshold.},
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_server
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_server
+@@ -80,17 +80,17 @@
+     default => "guest"
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
+--- nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_watermark
++++ nagios-plugins-rabbitmq-2.0.3/scripts/check_rabbitmq_watermark
+@@ -64,17 +64,17 @@
+     default => "/"
+ );
+ 
+-$p->add_arg(spec => 'ssl|ssl!',
++$p->add_arg(spec => 'ssl!',
+     help => "Use SSL (default: false)",
+     default => 0
+ );
+ 
+-$p->add_arg(spec => 'ssl_strict|ssl_strict!',
++$p->add_arg(spec => 'ssl_strict!',
+     help => "Verify SSL certificate (default: true)",
+     default => 1
+ );
+ 
+-$p->add_arg(spec => 'proxy|proxy!',
++$p->add_arg(spec => 'proxy!',
+     help => "Use environment proxy (default: true)",
+     default => 1
+ );
